@@ -1,0 +1,13 @@
+.vscode/**
+.vscode-test/**
+out/tests/**
+src/**
+.gitignore
+.eslintignore
+*.vsix
+vsc-extension-quickstart.md
+tsconfig.json
+tslint.json
+.prettierrc
+.prettierignore
+node_modules/**
